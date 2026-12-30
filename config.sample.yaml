@@ -1,0 +1,4 @@
+# Copy into your site's config/config.yaml. The key goes in .env.local, never here:
+#   EMAIL_VALIDATION_ORG_API_KEY=your key
+email_validation_org:
+    stop_on_remove: true
